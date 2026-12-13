@@ -28,7 +28,7 @@
 		"create-strof": "dist/create-strof-cli.js"
 	},
 	"files": [
-		"dist/create-strof-cli.js",
+		"dist/*.js",
 		"dist/template/",
 		"!dist/**/*.map",
 		"!dist/**/*.spec.*"
