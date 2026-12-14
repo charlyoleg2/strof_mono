@@ -22,6 +22,8 @@ Usage of strof
 
 ```shell
 npm create strof@latest
+# or
+# npx bopac
 cd strofDir
 npm install
 vim data/rep_contacts.txt
